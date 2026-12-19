@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="PhotoStudio V9 Logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="22" y="34" width="84" height="62" rx="12" fill="none" stroke="#e0f2fe" stroke-width="6"/>
+  <circle cx="64" cy="65" r="17" fill="none" stroke="#38bdf8" stroke-width="6"/>
+  <circle cx="88" cy="48" r="4" fill="#e0f2fe"/>
+  <text x="64" y="114" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#e0f2fe">PHOTOSTUDIO V9</text>
+</svg>

@@ -1,0 +1,11 @@
+1fb816662be151cc6f4c0c667812b304ac5fbd955923519c0bc70030663f6549  PhotoStudio-V9-Worker-Standalone-Setup-x64.exe
+359bce6672bafcc52bf11c5142d454b09191c9d4e7b1ff0ca377f41c85c6d158  PhotoStudio-V9-Worker-Standalone-Portable-x64.zip
+6f5bec8c434a84ca0190ddb252116ae948708aa73b5174c97bcd930df8a97af3  PhotoStudio-V9-RC3-Controller-ubuntu24.04-x86_64.AppImage
+d9900ab14d18092ae2abb7a1170fb514bb0961b8f81dcf8c3c3f813116688e52  PhotoStudio-V9-RC3-Controller-ubuntu22.04-x86_64.AppImage
+4b5fa8cde9b0f4e8c25f6928ad09d4e59b14205817e10f54995a6bfff70ac71f  PhotoStudio-V9-Ubuntu-26.04-Offline-x64.tar.gz
+8ac201295019cd9ae090957d0bf67f8d73f3749b83e3831b698d4871a175e2db  PhotoStudio-V9-Ubuntu-24.04-Offline-x64.tar.gz
+1da6b0c93bc4dbf262780ddc4075e2ffaefce27189c4ad991eeffd05b4c5e437  PhotoStudio-V9-Ubuntu-22.04-Offline-x64.tar.gz
+70638eb6a3ee3ba3664f5f334e70d0c36e54c12ca2f00056bb1c00e5369d8478  PhotoStudio-v0.2.0-rc3-acceptance-preview-arm64-v8a.apk
+4871dfe7c1566f70ff42c8a1ef54ddaed85ad579e2b785cf08f5fc5ecd27d491  PhotoStudio-v0.2.0-rc3-acceptance-preview-armeabi-v7a.apk
+9bf80fc4618835b2192916f7e63eae7726450358d8b95b0144e9a0faa32953aa  PhotoStudio-v0.2.0-rc3-acceptance-preview-x86_64.apk
+6262516b80aeca4dacc1501a190e67d0643053272025270f4f643eee7396e587  PhotoStudio-v0.2.0-rc3-acceptance-preview-universal.apk

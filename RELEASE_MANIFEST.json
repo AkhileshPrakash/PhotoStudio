@@ -1,0 +1,11 @@
+{
+  "product": "PhotoStudio V9",
+  "release": "RC3 Acceptance Preview",
+  "tag": "v9.0.0-rc3-preview",
+  "repository": "https://github.com/AkhileshPrakash/PhotoStudio",
+  "autopilot_enabled": false,
+  "signing_notes": {
+    "android": "Debug-signed with isolated package ID com.photostudio.gallery.v9test for side-by-side preview; Android cloud CI job failed on runner SDK, so APKs were built and verified locally with testDebugUnitTest, assembleDebug, aapt2, and apksigner.",
+    "physical_acceptance": "19 physical-device checkpoints remain open pending end-user device verification."
+  }
+}
