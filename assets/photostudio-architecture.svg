@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-label="PhotoStudio Architecture Diagram">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+  <rect width="960" height="280" rx="16" fill="#0b1120"/>
+
+  <!-- Node 1: Storage -->
+  <rect x="28" y="65" width="195" height="150" rx="12" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="2"/>
+  <text x="125" y="108" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#f8fafc">Photo Library</text>
+  <text x="125" y="130" font-family="system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#94a3b8">&amp; User Storage</text>
+  <text x="125" y="162" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#38bdf8">Local SSD / HDD / Drive</text>
+  <text x="125" y="182" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#cbd5e1">SQLite DB &amp; Thumbnails</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="223" y1="140" x2="275" y2="140" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Node 2: Ubuntu Controller -->
+  <rect x="280" y="55" width="215" height="170" rx="12" fill="url(#cardBg)" stroke="#8b5cf6" stroke-width="2.5"/>
+  <text x="387" y="96" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#f8fafc">Ubuntu Controller</text>
+  <text x="387" y="122" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#cbd5e1">Gallery UI &amp; Albums</text>
+  <text x="387" y="144" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#cbd5e1">Task Leases &amp; Validation</text>
+  <text x="387" y="166" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#cbd5e1">TLS Pinning &amp; Pairing</text>
+  <text x="387" y="196" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#a78bfa">Central Authority</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="495" y1="110" x2="560" y2="95" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="560" y1="115" x2="495" y2="130" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Arrow 2->4 -->
+  <line x1="495" y1="170" x2="560" y2="185" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="560" y1="205" x2="495" y2="190" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Node 3: Workers -->
+  <rect x="566" y="34" width="366" height="100" rx="12" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="2"/>
+  <text x="749" y="68" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#f8fafc">Ubuntu &amp; Windows Workers</text>
+  <text x="749" y="92" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#cbd5e1">YuNet Face Detection + SFace Embeddings (CPU)</text>
+  <text x="749" y="114" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#38bdf8">Eco / Balanced / Performance / Custom Limits</text>
+
+  <!-- Node 4: Android App -->
+  <rect x="566" y="152" width="366" height="96" rx="12" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="2"/>
+  <text x="749" y="186" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#f8fafc">Android Mobile Application</text>
+  <text x="749" y="210" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle" fill="#cbd5e1">Companion Gallery, QR Pairing &amp; Rule-Based Sync</text>
+  <text x="749" y="232" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#a78bfa">LAN / Tailscale Pinned HTTPS</text>
+</svg>
